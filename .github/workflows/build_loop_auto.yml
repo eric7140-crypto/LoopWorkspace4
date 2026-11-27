@@ -106,7 +106,8 @@ jobs:
           shallow_since: 6 months ago
           target_repo_token: ${{ secrets.GH_PAT }}
           upstream_sync_branch: ${{ env.UPSTREAM_BRANCH }}
-          upstream_sync_repo: ${{ env.UPSTREAM_REPO }}
+          upstream_sync_repo: ${{ env.UPSTREAM_REPO }}      
+          upstream_pull_args: '-s recursive -Xtheirs'
 
       # Display a sample message based on the sync output var 'has_new_commits'
       - name: New commits found
